@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Education – Ankita Tripathy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-name" href="index.html">Ankita Tripathy</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="education.html" class="active">Education</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero">
+    <div class="container">
+      <div class="page-hero-label">Academic Background</div>
+      <h1 style="font-size:clamp(2rem,4vw,3.2rem)">Education</h1>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-label fade">Degrees</div>
+      <h2 class="fade" style="margin-bottom:2rem;">Academic <em>Credentials</em></h2>
+      <div class="edu-list fade">
+        <div class="edu-card">
+          <div class="edu-left">
+            <div class="edu-date">Aug 2024 – Aug 2026</div>
+            <div class="edu-note">Expected Graduation</div>
+          </div>
+          <div class="edu-right">
+            <div class="edu-degree">Master of Science — Artificial Intelligence &amp; Business Analytics</div>
+            <div class="edu-school">University of South Florida, Muma College of Business · Tampa, FL</div>
+            <div style="margin-top:.8rem;display:flex;flex-wrap:wrap;gap:.4rem;">
+              <span class="chip chip-gold">AI / ML</span>
+              <span class="chip chip-gold">Business Analytics</span>
+              <span class="chip chip-gold">NLP</span>
+              <span class="chip chip-gold">Data Science</span>
+            </div>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-left">
+            <div class="edu-date">Sept 2009 – June 2013</div>
+          </div>
+          <div class="edu-right">
+            <div class="edu-degree">Bachelor of Engineering — Electronics &amp; Instrumentation</div>
+            <div class="edu-school">Institute of Technical Education &amp; Research, SOA University · India</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg2);">
+    <div class="container">
+      <div class="section-label fade">Certifications</div>
+      <h2 class="fade" style="margin-bottom:2rem;"><em>Credentials</em> &amp; Training</h2>
+      <div class="cert-grid fade">
+        <div class="cert-card">
+          <div class="cert-issuer">Snowflake</div>
+          <div class="cert-name">SnowPro Associate — Advanced Data Warehousing &amp; SQL Analytics</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-issuer">Google / Coursera</div>
+          <div class="cert-name">Google Data Analytics Professional Certificate</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-issuer">Coursera</div>
+          <div class="cert-name">SDLC Specialization</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-issuer">Coursera</div>
+          <div class="cert-name">Database Management Essentials &amp; Statistical Inference</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-issuer">IIBF</div>
+          <div class="cert-name">Anti-Money Laundering &amp; Know Your Customer (AML/KYC)</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-issuer">LinkedIn Learning</div>
+          <div class="cert-name">NoSQL — MongoDB &amp; Redis</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2025 Ankita Tripathy · Tampa, FL</span>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/ankita-tripathy35/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/Aankitatripathy" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="mailto:ankita.sk35@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+<script>document.querySelectorAll('.fade').forEach(el=>{new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')});},{threshold:.06}).observe(el)});</script>
+</body></html>

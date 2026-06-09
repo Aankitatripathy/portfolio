@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Experience – Ankita Tripathy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-name" href="index.html">Ankita Tripathy</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html" class="active">Experience</a>
+      <a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="education.html">Education</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero">
+    <div class="container">
+      <div class="page-hero-label">Work History</div>
+      <h1 style="font-size:clamp(2rem,4vw,3.2rem)">Experience</h1>
+      <p style="font-size:.95rem;color:var(--muted2);margin-top:.5rem;max-width:580px;">Roles where I delivered measurable analytics, BI, and business outcomes — across corporate banking, trade finance, retail lending, and cybersecurity research.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container fade">
+      <div class="exp-tabs">
+        <button class="exp-tab active" onclick="switchTab(this,'tab-usf')">USF · Research Analyst</button>
+        <button class="exp-tab" onclick="switchTab(this,'tab-am')">Federal Bank · Asst. Manager</button>
+        <button class="exp-tab" onclick="switchTab(this,'tab-assoc')">Federal Bank · Associate</button>
+      </div>
+
+      <!-- USF -->
+      <div class="exp-panel active" id="tab-usf">
+        <div class="exp-card">
+          <div class="exp-card-header">
+            <div>
+              <div class="exp-role-title">Graduate Research Assistant — AI, ML &amp; Data Analytics</div>
+              <div class="exp-org">University of South Florida, Muma College of Business · Tampa, FL</div>
+              <div class="exp-chips">
+                <span class="chip chip-gold">ML / AI</span>
+                <span class="chip chip-gold">NLP Pipelines</span>
+                <span class="chip chip-gold">Scikit-learn</span>
+                <span class="chip chip-gold">Fraud Analytics</span>
+                <span class="chip chip-gold">Tableau</span>
+                <span class="chip chip-gold">Python</span>
+              </div>
+            </div>
+            <span class="exp-date">May 2025 → Present</span>
+          </div>
+          <div class="exp-body">
+            <ul class="exp-list">
+              <li>Engineered end-to-end <strong>ML pipelines</strong> for cybersecurity fraud risk prediction — trained and tuned Logistic Regression, Random Forest, and Neural Network classifiers (Scikit-learn); applied <strong>SMOTE for class imbalance</strong>, feature engineering across 15+ variables, and k-fold cross-validation — achieving <strong>79% accuracy and 99.6% ROC-AUC</strong> on 5,000+ fraud records.</li>
+              <li>Built a <strong>full NLP-powered fraud intelligence pipeline</strong> for Digital Arrest scam research: web-scraped thousands of cybercrime cases from 8+ Indian news sources (Python, BeautifulSoup, requests), applied <strong>regex-based entity extraction and rule-based NLP classification</strong> to convert unstructured news text into structured datasets — extracting victim profiles, impersonated agencies (CBI, ED, Police, TRAI), scam tactics, financial losses, and psychological manipulation patterns across an <strong>11-dimension intelligence framework</strong>.</li>
+              <li>Developed <strong>AI-assisted preprocessing and feature extraction workflows</strong> using Python (Pandas, NumPy, regex, NLP pipelines) — automated ingestion, deduplication, field standardization, and transformation across multi-source cybercrime datasets, <strong>reducing manual research effort by 70%</strong>.</li>
+              <li>Applied <strong>classification and pattern detection models</strong> to identify behavioral fraud signals and victim targeting clusters — translated outputs into executive-ready <strong>Tableau and Power BI dashboards</strong> for 200+ stakeholders, combining ML results with business narrative for non-technical audiences.</li>
+              <li>Designed and deployed an <strong>AI-powered chatbot</strong> integration — structured training data pipelines, defined ML interface specifications, managed product backlog in JIRA, and validated model outputs across the full SDLC from requirements through production.</li>
+              <li>Automated <strong>ETL data pipelines</strong> using Python and SQL — tracked <strong>800+ operational KPIs</strong> through Power BI dashboards, cut reporting turnaround by <strong>35%</strong>, and improved program engagement visibility by <strong>20%</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- ASST MANAGER -->
+      <div class="exp-panel" id="tab-am">
+        <div class="exp-card">
+          <div class="exp-card-header">
+            <div>
+              <div class="exp-role-title">Assistant Manager — Business Analyst</div>
+              <div class="exp-org">The Federal Bank Ltd · Pune, India</div>
+              <div class="exp-chips">
+                <span class="chip chip-gold">Corporate Banking</span>
+                <span class="chip chip-gold">Credit Risk</span>
+                <span class="chip chip-gold">Trade Finance</span>
+                <span class="chip chip-gold">Forex</span>
+                <span class="chip chip-gold">Tableau</span>
+                <span class="chip chip-gold">Power BI</span>
+                <span class="chip chip-gold">ETL</span>
+              </div>
+            </div>
+            <span class="exp-date">Oct 2021 → Aug 2024</span>
+          </div>
+          <div class="exp-body">
+            <ul class="exp-list">
+              <li>Delivered analytics for a <strong>Rs 1.5B+ corporate banking portfolio (111 clients)</strong> — tracked credit risk KPIs, covenant compliance, and NPA migration; built Tableau and Power BI dashboards covering <strong>7 executive KPIs</strong>, cutting senior reporting time by <strong>30%</strong> and replacing 12+ manual weekly reports.</li>
+              <li>Engineered <strong>automated ETL pipelines</strong> (SQL stored procedures + Python) processing millions of financial records daily from Core Banking System — boosting efficiency by <strong>35%</strong> and cutting lending decision time <strong>from days to hours</strong>.</li>
+              <li>Built <strong>predictive models</strong> for credit risk scoring and P&L forecasting; scenario and sensitivity analysis improved forecast accuracy by <strong>20%</strong> and directly informed capital allocation strategy for senior leadership.</li>
+              <li>Designed A/B tests on FX pricing; redesigned <strong>250+ digital banking workflows</strong>, reducing turnaround by 35%; insights contributed to <strong>300% forex fee income growth</strong> and a <strong>Top 3 national ranking</strong> in trade finance fee income.</li>
+              <li>Managed end-to-end <strong>trade finance and forex operations</strong> — LC, BG, SBLC, export/import bills, forward contracts, SWIFT remittances — with full UCP 600, ISBP, RBI, FEMA, and FEDAI compliance for 111+ corporate clients.</li>
+              <li>Authored <strong>250+ BRDs and functional specifications</strong>; led gap analysis, UAT, regression testing, and go-live sign-off as primary business–technology liaison. Mentored <strong>5 junior analysts</strong> on KPI reporting and compliance standards.</li>
+              <li>Managed bancassurance analytics for life and health insurance — premium analysis, lapse risk modeling, and IRDAI compliance reporting; pricing insights contributed to forex fee income growth over 3 years.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- ASSOCIATE -->
+      <div class="exp-panel" id="tab-assoc">
+        <div class="exp-card">
+          <div class="exp-card-header">
+            <div>
+              <div class="exp-role-title">Associate — Analyst</div>
+              <div class="exp-org">The Federal Bank Ltd · Pune, India</div>
+              <div class="exp-chips">
+                <span class="chip chip-gold">Retail Banking</span>
+                <span class="chip chip-gold">Lending Analytics</span>
+                <span class="chip chip-gold">AML / KYC</span>
+                <span class="chip chip-gold">MIS Reporting</span>
+                <span class="chip chip-gold">Power BI</span>
+                <span class="chip chip-gold">Excel (Advanced)</span>
+              </div>
+            </div>
+            <span class="exp-date">Feb 2014 → Sep 2021</span>
+          </div>
+          <div class="exp-body">
+            <ul class="exp-list">
+              <li>Tracked a <strong>Rs 2B retail lending portfolio (1,500+ accounts)</strong> using Power BI and Excel dashboards — flagged NPA and SMA risks early, restructured <strong>300+ stressed accounts</strong> through data-driven repayment analysis, reducing portfolio defaults by <strong>20%</strong>.</li>
+              <li>Built an <strong>automated MIS reporting suite</strong> (Excel VBA macros, Power Query, pivot tables, SQL) replacing entirely manual weekly workflows for disbursals, renewals, NPA tracking, and SMA monitoring — <strong>improving reporting speed by 40%</strong> with zero data entry errors and audit-ready outputs.</li>
+              <li>Extracted and analyzed <strong>forex and trade finance transaction data</strong> — letters of credit, bank guarantees, inward/outward remittances, FEDAI-compliant FX settlements — generating dashboards and variance analysis reports for the regional treasury team.</li>
+              <li>Analyzed <strong>2,000+ loan applications</strong> using CIBIL scores, obligation ratios, and collateral valuation; performed variance and trend analysis on branch-level fee income and NPA ratios; prepared structured credit notes for senior officer sign-off.</li>
+              <li>Completed <strong>KYC validation for 5,000+ clients</strong> under AML/BSA-aligned compliance standards; trained branch teams on AML and data standards — <strong>cutting documentation errors by 30%</strong>.</li>
+              <li>Built bancassurance dashboards tracking premium collections, lapse risk, and claim ratios for <strong>IRDAI regulatory reporting</strong>; supported audit preparation and operational control reviews across branch banking operations.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2025 Ankita Tripathy · Tampa, FL</span>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/ankita-tripathy35/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/Aankitatripathy" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="mailto:ankita.sk35@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+<script>
+function switchTab(btn,id){
+  document.querySelectorAll('.exp-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.exp-panel').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(id).classList.add('active');
+}
+document.querySelectorAll('.fade').forEach(el=>{new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')});},{threshold:.08}).observe(el)});
+</script>
+</body></html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Projects – Ankita Tripathy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-name" href="index.html">Ankita Tripathy</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a>
+      <a href="projects.html" class="active">Projects</a><a href="skills.html">Skills</a><a href="education.html">Education</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero">
+    <div class="container">
+      <div class="page-hero-label">Selected Work</div>
+      <h1 style="font-size:clamp(2rem,4vw,3.2rem)">Projects</h1>
+      <p style="font-size:.95rem;color:var(--muted2);margin-top:.5rem;">Analytics, ML, NLP, and BI work across cybersecurity, banking, and global economics.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="proj-grid fade">
+
+        <!-- 01 -->
+        <div class="proj-card">
+          <div class="proj-card-header">
+            <div class="proj-meta">
+              <span class="proj-num">01</span>
+              <div class="proj-badges">
+                <span class="chip chip-gold">NLP</span>
+                <span class="chip chip-gold">Fraud Intelligence</span>
+                <span class="chip chip-green">Research</span>
+              </div>
+            </div>
+            <div class="proj-title">Digital Arrest Scam Analytics Framework</div>
+            <p class="proj-desc">Web-scraped <strong>thousands of cybercrime records</strong> from 8+ Indian news sources (BeautifulSoup, requests, Pandas). Built an <strong>11-dimension structured intelligence framework</strong> covering victim demographics, scam tactics, impersonated agencies (CBI, ED, Police, TRAI), financial losses, psychological manipulation patterns, and law enforcement outcomes. Applied NLP entity extraction and rule-based classification pipelines to convert unstructured news text into analysis-ready fraud intelligence datasets — supporting trend analysis, hotspot mapping, and prevention research.</p>
+          </div>
+          <div class="proj-card-body">
+            <div class="proj-stack">
+              <span class="chip">Python</span><span class="chip">BeautifulSoup</span><span class="chip">Pandas</span>
+              <span class="chip">Regex</span><span class="chip">NLP</span><span class="chip">Tableau</span><span class="chip">SQL</span>
+            </div>
+            <div class="proj-metrics">
+              <div><span class="pm-val">8+</span><span class="pm-lbl">news sources</span></div>
+              <div><span class="pm-val">11</span><span class="pm-lbl">dimensions</span></div>
+              <div><span class="pm-val">2021→</span><span class="pm-lbl">coverage</span></div>
+            </div>
+            <div class="proj-links">
+              <a class="btn btn-outline-gold" href="https://github.com/Aankitatripathy" target="_blank" rel="noopener">↗ View on GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02 -->
+        <div class="proj-card">
+          <div class="proj-card-header">
+            <div class="proj-meta">
+              <span class="proj-num">02</span>
+              <div class="proj-badges">
+                <span class="chip chip-gold">ML</span>
+                <span class="chip chip-gold">Classification</span>
+              </div>
+            </div>
+            <div class="proj-title">Predicting Arrests in Chicago Crime Data</div>
+            <p class="proj-desc">Analyzed <strong>1M+ crime records</strong> to predict arrest likelihood using supervised ML. Performed EDA, feature engineering, and class imbalance handling (SMOTE) before training Logistic Regression, Random Forest, and Neural Network classifiers. Built <strong>Tableau dashboards</strong> visualizing crime hotspots, arrest trends by district, confusion matrices, and ROC curves — translating model outputs into stakeholder-ready business intelligence.</p>
+          </div>
+          <div class="proj-card-body">
+            <div class="proj-stack">
+              <span class="chip">Python</span><span class="chip">Scikit-learn</span><span class="chip">SMOTE</span>
+              <span class="chip">Pandas</span><span class="chip">SQL</span><span class="chip">Tableau</span>
+            </div>
+            <div class="proj-metrics">
+              <div><span class="pm-val">79%</span><span class="pm-lbl">accuracy</span></div>
+              <div><span class="pm-val">99.6%</span><span class="pm-lbl">ROC-AUC</span></div>
+              <div><span class="pm-val">1M+</span><span class="pm-lbl">records</span></div>
+            </div>
+            <div class="proj-links">
+              <a class="btn btn-outline-gold" href="https://github.com/Aankitatripathy" target="_blank" rel="noopener">↗ View on GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03 -->
+        <div class="proj-card">
+          <div class="proj-card-header">
+            <div class="proj-meta">
+              <span class="proj-num">03</span>
+              <div class="proj-badges">
+                <span class="chip chip-gold">Data Integration</span>
+                <span class="chip chip-gold">Macro Analytics</span>
+              </div>
+            </div>
+            <div class="proj-title">Global Military, Education &amp; Prosperity Analysis</div>
+            <p class="proj-desc">Consolidated <strong>7+ global datasets</strong> (World Bank, SIPRI, Legatum Index) across 150+ countries and 30 years. Ran regression analysis, correlation studies, and time-series trend analysis to uncover macro-level relationships between defense spending, education investment, and national prosperity. Built interactive <strong>Tableau dashboards</strong> with animated heat maps, scatter plots, and time-series filters for executive-ready insight delivery.</p>
+          </div>
+          <div class="proj-card-body">
+            <div class="proj-stack">
+              <span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Regression</span>
+              <span class="chip">Tableau</span><span class="chip">Time-series</span>
+            </div>
+            <div class="proj-metrics">
+              <div><span class="pm-val">7+</span><span class="pm-lbl">datasets</span></div>
+              <div><span class="pm-val">150+</span><span class="pm-lbl">countries</span></div>
+              <div><span class="pm-val">30 yrs</span><span class="pm-lbl">coverage</span></div>
+            </div>
+            <div class="proj-links">
+              <a class="btn btn-outline-gold" href="https://github.com/Aankitatripathy" target="_blank" rel="noopener">↗ View on GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04 -->
+        <div class="proj-card">
+          <div class="proj-card-header">
+            <div class="proj-meta">
+              <span class="proj-num">04</span>
+              <div class="proj-badges">
+                <span class="chip chip-gold">Banking Analytics</span>
+                <span class="chip chip-gold">ETL · BI</span>
+              </div>
+            </div>
+            <div class="proj-title">Corporate Banking Portfolio Intelligence Suite</div>
+            <p class="proj-desc">Built the complete analytics infrastructure for a <strong>Rs 1.5B+ corporate banking portfolio</strong> — automated ETL pipelines from Core Banking System (SQL + Python), Tableau and Power BI dashboards tracking 7 executive KPIs, and predictive models for credit risk and P&L forecasting. Operationalized in a live banking environment. Replaced 12+ manual reports, reduced reporting time by 30%, improved forecast accuracy by 20%, and contributed to 300% forex income growth.</p>
+          </div>
+          <div class="proj-card-body">
+            <div class="proj-stack">
+              <span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Tableau</span>
+              <span class="chip">Power BI</span><span class="chip">ETL</span><span class="chip">Snowflake</span>
+            </div>
+            <div class="proj-metrics">
+              <div><span class="pm-val">−30%</span><span class="pm-lbl">reporting time</span></div>
+              <div><span class="pm-val">+20%</span><span class="pm-lbl">forecast accuracy</span></div>
+              <div><span class="pm-val">300%</span><span class="pm-lbl">forex growth</span></div>
+            </div>
+            <div class="proj-links">
+              <a class="btn btn-outline-gold" href="https://github.com/Aankitatripathy" target="_blank" rel="noopener">↗ View on GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2025 Ankita Tripathy · Tampa, FL</span>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/ankita-tripathy35/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/Aankitatripathy" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="mailto:ankita.sk35@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+<script>document.querySelectorAll('.fade').forEach(el=>{new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')});},{threshold:.06}).observe(el)});</script>
+</body></html>
